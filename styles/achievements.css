@@ -1,0 +1,412 @@
+.achievements-section {
+  position: relative;
+  padding: 88px 0 94px;
+  overflow: hidden;
+  color: #f6fbf8;
+  background: #173b37;
+}
+
+.achievements-section::before {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 760px;
+  height: 760px;
+  border: 1px solid rgba(191, 233, 223, 0.1);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 82px rgba(191, 233, 223, 0.025),
+    0 0 0 166px rgba(191, 233, 223, 0.018);
+  content: "";
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+.achievements-promo {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.achievements-promo h2 {
+  margin: 0;
+  color: #fff;
+  font-family: "Microsoft YaHei UI", "PingFang SC", "Montserrat", sans-serif;
+  font-size: clamp(38px, 5vw, 56px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+}
+
+.achievements-promo p {
+  max-width: 720px;
+  margin: 20px auto 0;
+  color: rgba(239, 249, 245, 0.78);
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.achievements-cta {
+  display: inline-flex;
+  min-height: 60px;
+  margin-top: 34px;
+  padding: 0 38px;
+  color: #fff !important;
+  border-radius: 999px;
+  background: #319286;
+  box-shadow: 0 14px 30px rgba(4, 25, 22, 0.28);
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  transition: background 170ms ease, box-shadow 170ms ease, transform 170ms ease;
+}
+
+.achievements-cta:hover {
+  color: #fff;
+  background: #3eaa9a;
+  box-shadow: 0 18px 36px rgba(4, 25, 22, 0.34);
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.achievements-cta:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, 0.78);
+  outline-offset: 4px;
+}
+
+.achievements-detail-main {
+  width: min(calc(100% - 48px), 1080px);
+}
+
+.achievements-detail-heading {
+  padding-bottom: 48px;
+  border-bottom: 1px solid #d5dfd9;
+}
+
+.achievements-detail-heading h1 {
+  max-width: 900px;
+  margin: 0;
+  color: #173b37;
+  font-family: "STZhongsong", "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
+  font-size: clamp(48px, 7vw, 78px);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 1.12;
+}
+
+.achievements-detail-heading p {
+  max-width: 760px;
+  margin: 24px 0 0;
+  color: #526664;
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+.achievement-group {
+  --group-accent: #24786f;
+  --group-soft: #dceeea;
+  margin-top: 88px;
+  scroll-margin-top: 30px;
+}
+
+#achievement-papers {
+  --group-accent: #173b37;
+  --group-soft: #dbeae5;
+}
+
+#achievement-projects {
+  --group-accent: #24786f;
+  --group-soft: #d9efea;
+}
+
+#achievement-competitions {
+  --group-accent: #54766d;
+  --group-soft: #e1ebe5;
+}
+
+.achievement-group-heading {
+  display: flex;
+  margin-bottom: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #cddad3;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.achievement-group-heading h2 {
+  margin: 0;
+  color: #173b37;
+  font-family: "STZhongsong", "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
+  font-size: clamp(38px, 5vw, 52px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+}
+
+.achievement-group-heading > span {
+  margin-bottom: 6px;
+  padding: 5px 12px;
+  color: var(--group-accent);
+  border-radius: 999px;
+  background: var(--group-soft);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.achievement-entry {
+  padding: 36px 0 40px;
+  border-bottom: 1px solid #dbe4df;
+}
+
+.achievement-entry:last-child {
+  border-bottom: 0;
+}
+
+.achievement-entry h3 {
+  max-width: 930px;
+  margin: 0;
+  color: #1b2b2d;
+  font-family: "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  font-size: clamp(23px, 3vw, 30px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.42;
+  text-wrap: balance;
+}
+
+.achievement-subtitle {
+  display: flex;
+  margin: 13px 0 0;
+  color: #536765;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.achievement-subtitle > span,
+.achievement-meta dt,
+.result-outcome h4,
+.result-subtitle {
+  color: var(--group-accent);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.achievement-subtitle > span {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--group-soft);
+}
+
+.achievement-meta {
+  display: grid;
+  margin: 24px 0 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 38px;
+}
+
+.achievement-meta > div {
+  display: grid;
+  min-width: 0;
+  padding: 11px 0;
+  border-bottom: 1px dashed #d4dfd8;
+  grid-template-columns: 108px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.achievement-meta dt {
+  padding-top: 2px;
+}
+
+.achievement-meta dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: #3f5355;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.achievement-meta a {
+  display: inline-flex;
+  min-height: 28px;
+  margin-left: 4px;
+  padding: 0 9px;
+  color: var(--group-accent);
+  border-radius: 999px;
+  background: var(--group-soft);
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.achievement-meta a:hover {
+  text-decoration: underline;
+}
+
+.paper-result-figure {
+  max-width: 860px;
+  margin: 30px auto 0;
+  overflow: hidden;
+  border: 1px solid rgba(23, 59, 55, 0.1);
+  border-radius: 17px;
+  background: #e1e9e3;
+  box-shadow: 0 14px 32px rgba(23, 59, 55, 0.11);
+  aspect-ratio: 16 / 9;
+}
+
+.paper-result-figure img,
+.result-gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.result-subtitle {
+  margin: 27px 0 11px;
+  line-height: 1.5;
+}
+
+.result-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.result-gallery[data-count="1"] {
+  max-width: 860px;
+  margin: 0 auto;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.result-gallery[data-count="2"] {
+  max-width: 860px;
+  margin: 0 auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.result-gallery figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(23, 59, 55, 0.1);
+  border-radius: 15px;
+  background: #e1e9e3;
+  box-shadow: 0 12px 28px rgba(23, 59, 55, 0.1);
+  aspect-ratio: 16 / 10;
+}
+
+.result-gallery[data-count="1"] figure {
+  aspect-ratio: 16 / 9;
+}
+
+.result-outcome {
+  margin-top: 27px;
+  padding: 20px 22px;
+  border-left: 4px solid var(--group-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--group-soft);
+}
+
+.result-outcome h4 {
+  margin: 0 0 7px;
+}
+
+.result-outcome p {
+  margin: 0;
+  color: #3f5555;
+  font-size: 15px;
+  line-height: 1.9;
+  white-space: pre-line;
+}
+
+.achievement-empty {
+  margin-top: 24px;
+  padding: 32px 22px;
+  color: #758785;
+  border: 1px dashed #b9cac2;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.55);
+  text-align: center;
+  font-size: 14px;
+}
+
+@media (max-width: 767.98px) {
+  .achievements-section {
+    padding: 68px 0 76px;
+  }
+
+  .achievements-promo p {
+    font-size: 15px;
+  }
+
+  .achievements-cta {
+    width: 100%;
+    min-height: 58px;
+    padding: 0 22px;
+    font-size: 16px;
+  }
+
+  .achievements-detail-main {
+    width: min(calc(100% - 32px), 1080px);
+  }
+
+  .achievements-detail-heading {
+    padding-bottom: 34px;
+  }
+
+  .achievements-detail-heading p {
+    font-size: 16px;
+  }
+
+  .achievement-group {
+    margin-top: 64px;
+  }
+
+  .achievement-entry {
+    padding: 28px 0 32px;
+  }
+
+  .achievement-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .achievement-meta > div {
+    grid-template-columns: 96px minmax(0, 1fr);
+  }
+
+  .result-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .result-gallery[data-count="1"] {
+    grid-template-columns: 1fr;
+  }
+
+  .result-gallery figure {
+    border-radius: 11px;
+    aspect-ratio: 4 / 3;
+  }
+
+  .result-outcome {
+    padding: 17px 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .achievements-cta {
+    transition-duration: 0.01ms !important;
+  }
+}

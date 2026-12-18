@@ -1,0 +1,319 @@
+.team-section {
+  position: relative;
+  padding: 92px 0 104px;
+  overflow: hidden;
+  background-color: #f3f6f3;
+  background-image:
+    linear-gradient(rgba(23, 59, 55, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 59, 55, 0.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.team-section::before {
+  position: absolute;
+  top: -150px;
+  right: -130px;
+  width: 390px;
+  height: 390px;
+  border: 1px solid rgba(36, 120, 111, 0.12);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 58px rgba(36, 120, 111, 0.035),
+    0 0 0 116px rgba(36, 120, 111, 0.02);
+  content: "";
+  pointer-events: none;
+}
+
+.team-section-heading {
+  position: relative;
+  max-width: 760px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.team-section-heading h2 {
+  margin: 0;
+  color: #173b37;
+  font-family: "Microsoft YaHei UI", "PingFang SC", "Montserrat", sans-serif;
+  font-size: clamp(32px, 4vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.25;
+}
+
+.team-section-heading p {
+  max-width: 650px;
+  margin: 16px auto 0;
+  color: #5d706e;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.team-category-list {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 66px;
+}
+
+.team-category-block {
+  --team-accent: #24786f;
+  --team-soft: #dceeea;
+}
+
+#team-mentors {
+  --team-accent: #173b37;
+  --team-soft: #dbeae5;
+}
+
+#team-current {
+  --team-accent: #24786f;
+  --team-soft: #d9efea;
+}
+
+#team-alumni {
+  --team-accent: #54766d;
+  --team-soft: #e1ebe5;
+}
+
+.team-category-head {
+  display: flex;
+  margin-bottom: 24px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #cfdbd4;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.team-category-head h3 {
+  display: flex;
+  margin: 0;
+  color: #173b37;
+  align-items: center;
+  gap: 12px;
+  font-family: "Microsoft YaHei UI", "PingFang SC", "Montserrat", sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.team-category-head h3::before {
+  width: 10px;
+  height: 28px;
+  border-radius: 7px;
+  background: var(--team-accent);
+  content: "";
+}
+
+.team-category-head > span {
+  padding: 4px 11px;
+  color: var(--team-accent);
+  border-radius: 999px;
+  background: var(--team-soft);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.team-member-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.team-member-card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  padding: 24px;
+  overflow: hidden;
+  border: 1px solid #d9e3dd;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 8px 25px rgba(23, 59, 55, 0.065);
+  flex-direction: column;
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.team-member-card::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 4px;
+  background: var(--team-accent);
+  content: "";
+  transform: scaleX(0.28);
+  transform-origin: left;
+  transition: transform 180ms ease;
+}
+
+.team-member-card:hover {
+  border-color: #b9d0c6;
+  box-shadow: 0 14px 34px rgba(23, 59, 55, 0.11);
+  transform: translateY(-2px);
+}
+
+.team-member-card:hover::after {
+  transform: scaleX(1);
+}
+
+.team-member-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.team-member-avatar {
+  display: inline-grid;
+  width: 50px;
+  height: 50px;
+  color: var(--team-accent);
+  border-radius: 15px;
+  background: var(--team-soft);
+  flex: 0 0 auto;
+  font-family: "STZhongsong", "Songti SC", "SimSun", serif;
+  font-size: 23px;
+  font-weight: 700;
+  place-items: center;
+}
+
+.team-member-heading > div {
+  min-width: 0;
+  flex: 1;
+}
+
+.team-member-heading h4 {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: #1b2b2d;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.team-member-role {
+  margin: 3px 0 0;
+  color: #6e807e;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.team-member-group {
+  max-width: 96px;
+  padding: 4px 9px;
+  color: var(--team-accent);
+  border: 1px solid color-mix(in srgb, var(--team-accent) 23%, transparent);
+  border-radius: 999px;
+  background: var(--team-soft);
+  flex: 0 0 auto;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.team-member-meta {
+  display: flex;
+  margin: 19px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid #e1e9e4;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.team-member-meta > div {
+  display: grid;
+  grid-template-columns: 62px minmax(0, 1fr);
+  gap: 8px;
+}
+
+.team-member-meta dt {
+  color: #82918f;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+.team-member-meta dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: #405456;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.team-member-meta a {
+  color: #24786f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.team-member-meta a:hover {
+  text-decoration: underline;
+}
+
+.team-member-bio {
+  margin: 17px 0 0;
+  padding-top: 15px;
+  color: #526664;
+  border-top: 1px solid #e1e9e4;
+  font-size: 13px;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+.team-member-meta + .team-member-bio {
+  margin-top: 15px;
+}
+
+.team-empty {
+  padding: 30px 22px;
+  color: #7b8e8b;
+  border: 1px dashed #b9cac2;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.48);
+  text-align: center;
+  font-size: 13px;
+}
+
+@media (max-width: 991.98px) {
+  .team-member-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767.98px) {
+  .team-section {
+    padding: 68px 0 78px;
+    background-size: 44px 44px;
+  }
+
+  .team-section-heading {
+    margin-bottom: 44px;
+  }
+
+  .team-category-list {
+    gap: 52px;
+  }
+
+  .team-member-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .team-member-card {
+    padding: 20px;
+  }
+
+  .team-category-head h3 {
+    font-size: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .team-member-card,
+  .team-member-card::after {
+    transition-duration: 0.01ms !important;
+  }
+}

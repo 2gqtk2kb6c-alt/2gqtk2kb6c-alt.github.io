@@ -117,21 +117,18 @@
 
 .team-member-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
 }
 
 .team-member-card {
   position: relative;
-  display: flex;
   min-width: 0;
-  padding: 24px;
   overflow: hidden;
   border: 1px solid #d9e3dd;
-  border-radius: 18px;
+  border-radius: 20px;
   background: rgba(255, 255, 255, 0.94);
   box-shadow: 0 8px 25px rgba(23, 59, 55, 0.065);
-  flex-direction: column;
   transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
 }
 
@@ -158,6 +155,29 @@
   transform: scaleX(1);
 }
 
+.team-member-link {
+  display: flex;
+  min-height: 238px;
+  padding: 29px 18px 24px;
+  color: inherit;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+}
+
+.team-member-link:hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+.team-member-link:focus-visible {
+  outline: 3px solid rgba(49, 146, 134, 0.38);
+  outline-offset: -4px;
+  border-radius: 19px;
+}
+
 .team-member-heading {
   display: flex;
   align-items: center;
@@ -165,17 +185,28 @@
 }
 
 .team-member-avatar {
-  display: inline-grid;
-  width: 50px;
-  height: 50px;
+  display: grid;
+  width: 94px;
+  height: 94px;
+  margin-bottom: 17px;
+  overflow: hidden;
   color: var(--team-accent);
-  border-radius: 15px;
+  border: 3px solid #fff;
+  border-radius: 50%;
   background: var(--team-soft);
+  box-shadow: 0 0 0 1px #cbdad3, 0 9px 22px rgba(23, 59, 55, 0.12);
   flex: 0 0 auto;
   font-family: "STZhongsong", "Songti SC", "SimSun", serif;
-  font-size: 23px;
+  font-size: 34px;
   font-weight: 700;
   place-items: center;
+}
+
+.team-member-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .team-member-heading > div {
@@ -183,13 +214,18 @@
   flex: 1;
 }
 
-.team-member-heading h4 {
+.team-member-heading h4,
+.team-member-link h4 {
   margin: 0;
   overflow-wrap: anywhere;
   color: #1b2b2d;
-  font-size: 18px;
+  font-size: 19px;
   font-weight: 700;
   line-height: 1.4;
+}
+
+.team-member-link h4 {
+  margin-bottom: 10px;
 }
 
 .team-member-role {
@@ -200,14 +236,13 @@
 }
 
 .team-member-group {
-  max-width: 96px;
-  padding: 4px 9px;
+  max-width: 100%;
+  padding: 4px 11px;
   color: var(--team-accent);
   border: 1px solid color-mix(in srgb, var(--team-accent) 23%, transparent);
   border-radius: 999px;
   background: var(--team-soft);
-  flex: 0 0 auto;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   line-height: 1.5;
   text-align: center;
@@ -279,7 +314,7 @@
 
 @media (max-width: 991.98px) {
   .team-member-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -298,16 +333,34 @@
   }
 
   .team-member-grid {
-    grid-template-columns: 1fr;
-    gap: 15px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
   }
 
   .team-member-card {
-    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .team-member-link {
+    min-height: 204px;
+    padding: 23px 12px 20px;
+  }
+
+  .team-member-avatar {
+    width: 82px;
+    height: 82px;
+    margin-bottom: 14px;
+    font-size: 30px;
   }
 
   .team-category-head h3 {
     font-size: 22px;
+  }
+}
+
+@media (max-width: 430px) {
+  .team-member-grid {
+    grid-template-columns: 1fr;
   }
 }
 

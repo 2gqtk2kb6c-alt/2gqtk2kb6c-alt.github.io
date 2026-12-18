@@ -1,0 +1,185 @@
+.member-detail-main {
+  width: min(calc(100% - 48px), 920px);
+}
+
+.member-profile-card {
+  display: flex;
+  padding: 42px;
+  border: 1px solid #d6e1da;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 18px 44px rgba(23, 59, 55, 0.11);
+  align-items: center;
+  gap: 34px;
+}
+
+.member-profile-avatar {
+  display: grid;
+  width: 152px;
+  height: 152px;
+  overflow: hidden;
+  color: #24786f;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  background: #dceeea;
+  box-shadow: 0 0 0 1px #c5d8cf, 0 14px 30px rgba(23, 59, 55, 0.16);
+  flex: 0 0 auto;
+  font-family: "STZhongsong", "Songti SC", "SimSun", serif;
+  font-size: 54px;
+  font-weight: 700;
+  place-items: center;
+}
+
+.member-profile-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.member-profile-copy {
+  min-width: 0;
+}
+
+.member-profile-category {
+  display: inline-flex;
+  min-height: 28px;
+  margin-bottom: 11px;
+  padding: 0 11px;
+  color: #24786f;
+  border-radius: 999px;
+  background: #dceeea;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.member-profile-copy h1 {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: #173b37;
+  font-family: "STZhongsong", "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
+  font-size: clamp(40px, 6vw, 62px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+.member-profile-role {
+  margin: 10px 0 0;
+  color: #526664;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.member-profile-group {
+  display: inline-flex;
+  min-height: 30px;
+  margin-top: 14px;
+  padding: 0 12px;
+  color: #1f6d65;
+  border: 1px solid #bcded6;
+  border-radius: 999px;
+  background: #eef8f5;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.member-profile-section {
+  margin-top: 46px;
+  padding: 36px 40px;
+  border: 1px solid #d7e1db;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.86);
+}
+
+.member-profile-section h2 {
+  margin: 0 0 22px;
+  color: #173b37;
+  font-family: "STZhongsong", "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.member-profile-meta {
+  display: grid;
+  margin: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 34px;
+}
+
+.member-profile-meta > div {
+  display: grid;
+  min-width: 0;
+  padding: 12px 0;
+  border-bottom: 1px dashed #d3ded7;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 12px;
+}
+
+.member-profile-meta dt {
+  color: #24786f;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.8;
+}
+
+.member-profile-meta dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: #3f5355;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.member-profile-meta a {
+  color: #24786f;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.member-profile-meta a:hover {
+  text-decoration: underline;
+}
+
+.member-profile-bio p {
+  margin: 0;
+  color: #405456;
+  font-size: 16px;
+  line-height: 2;
+  white-space: pre-line;
+}
+
+@media (max-width: 680px) {
+  .member-detail-main {
+    width: min(calc(100% - 32px), 920px);
+  }
+
+  .member-profile-card {
+    padding: 31px 23px;
+    border-radius: 20px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .member-profile-avatar {
+    width: 126px;
+    height: 126px;
+    font-size: 45px;
+  }
+
+  .member-profile-section {
+    margin-top: 28px;
+    padding: 27px 22px;
+  }
+
+  .member-profile-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .member-profile-meta > div {
+    grid-template-columns: 90px minmax(0, 1fr);
+  }
+}
